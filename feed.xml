@@ -5,7 +5,15 @@
     <link>https://www.warhammer-community.com/en-gb/all-news-and-features/</link>
     <description>Unofficial RSS feed for Warhammer Community, built from the site's home page and sitemap since the official listing page requires JavaScript. Dates are the articles' own published dates where they could be read, otherwise the time this feed first noticed the article.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 27 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Saturday pre-orders – Enact the Great Plan</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/2ikxasp2/saturday-pre-orders-enact-the-great-plan/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/2ikxasp2/saturday-pre-orders-enact-the-great-plan/</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <description>New Seraphon are now available for pre-order.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/preorders-nov28-2-share-ewlyabcfjh.jpg" type="image/jpeg"/>
+    </item>
     <item>
       <title>Watch The Butcher’s Nails now</title>
       <link>https://www.warhammer-community.com/en-gb/articles/2kmzjoy4/watch-the-butchers-nails-now/</link>
@@ -157,14 +165,6 @@
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
       <description>Take a look at some of the new rules dropping with Battletome: Seraphon.</description>
       <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/aos_seraarmyrules-nov23-2-share-gdwfy1fwwd.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Sunday Preview – Seraphon strike from the heavens</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/ej1en5ql/sunday-preview-seraphon-strike-from-the-heavens/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/ej1en5ql/sunday-preview-seraphon-strike-from-the-heavens/</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Seraphon fight their way tooth and claw into the Mortal Realms in next week’s pre-orders.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-16-11/sundaypreview-nov22-2-share-gogpfvlafw.jpg" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
