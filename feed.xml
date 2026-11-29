@@ -5,7 +5,15 @@
     <link>https://www.warhammer-community.com/en-gb/all-news-and-features/</link>
     <description>Unofficial RSS feed for Warhammer Community, built from the site's home page and sitemap since the official listing page requires JavaScript. Dates are the articles' own published dates where they could be read, otherwise the time this feed first noticed the article.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sat, 28 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Sunday Preview – The Legion of the Damned materialise for Kill Team</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/kj2ljibq/sunday-preview-the-legion-of-the-damned-materialise-for-kill-team/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/kj2ljibq/sunday-preview-the-legion-of-the-damned-materialise-for-kill-team/</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Spectral Space Marines, brutal Nobz, and the terrifying Red Terror go on pre-order next week.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/sundaypreview-nov29-2-share-anh6ljp4f4.jpg" type="image/jpeg"/>
+    </item>
     <item>
       <title>Saturday pre-orders – Enact the Great Plan</title>
       <link>https://www.warhammer-community.com/en-gb/articles/2ikxasp2/saturday-pre-orders-enact-the-great-plan/</link>
@@ -157,14 +165,6 @@
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
       <description>Get your Dawn of War IV desk mat from your local Warhammer store.</description>
       <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/dow_gametrailer-nov23-2-share-d4c8zhvfd2.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Enact the Great Plan with new Seraphon army rules</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/kdqixspm/enact-the-great-plan-with-new-seraphon-army-rules/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/kdqixspm/enact-the-great-plan-with-new-seraphon-army-rules/</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Take a look at some of the new rules dropping with Battletome: Seraphon.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/aos_seraarmyrules-nov23-2-share-gdwfy1fwwd.jpg" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
