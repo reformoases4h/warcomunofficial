@@ -5,7 +5,23 @@
     <link>https://www.warhammer-community.com/en-gb/all-news-and-features/</link>
     <description>Unofficial RSS feed for Warhammer Community, built from the site's home page and sitemap since the official listing page requires JavaScript. Dates are the articles' own published dates where they could be read, otherwise the time this feed first noticed the article.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Saturday Pre-orders – Head behind enemy lines on Armageddon</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/ol3lyoln/saturday-pre-orders-head-behind-enemy-lines-on-armageddon/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/ol3lyoln/saturday-pre-orders-head-behind-enemy-lines-on-armageddon/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Grab new Kill Team pre-orders and a selection of classic kits.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/preorders-dec05-2-share-uzjiyuoi0s.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Christmas Countdown 5: Ashes of the Imperium extract</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/wihxjoev/christmas-countdown-5-ashes-of-the-imperium-extract/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/wihxjoev/christmas-countdown-5-ashes-of-the-imperium-extract/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Enjoy a free chapter from the first book in the Scouring series.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/xmascountdown5-2-share-kgou0cuqpo.jpg" type="image/jpeg"/>
+    </item>
     <item>
       <title>Christmas Countdown 4: Herald of the Horned Rat extract</title>
       <link>https://www.warhammer-community.com/en-gb/articles/7igu68li/christmas-countdown-4-herald-of-the-horned-rat-extract/</link>
@@ -149,22 +165,6 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <description>More than 100 new Warhammer Age of Sigmar videos are now available!</description>
       <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/whacademy_aos-dec01-2-share-paofokcwvy.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>The Rumour Engine – 1st of December</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/zwneiwb2/the-rumour-engine-1st-of-december/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/zwneiwb2/the-rumour-engine-1st-of-december/</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>What could it be?</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/rumourengine-dec01-2-share-p7r1ozmnlk.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Warhammer 40,000: Dawn of War IV makes planetfall</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn-of-war-iv-makes-planetfall/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn-of-war-iv-makes-planetfall/</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Return to Kronus with the Commander Edition of Dawn of War IV.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/dow4_launch-nov30-2-share-avilbwqpkx.jpg" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
