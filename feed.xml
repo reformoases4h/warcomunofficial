@@ -5,7 +5,47 @@
     <link>https://www.warhammer-community.com/en-gb/all-news-and-features/</link>
     <description>Unofficial RSS feed for Warhammer Community, built from the site's home page and sitemap since the official listing page requires JavaScript. Dates are the articles' own published dates where they could be read, otherwise the time this feed first noticed the article.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Warhammer 40,000: December Core Rules updates this week</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/1hsti6ax/warhammer-40000-december-core-rules-updates-this-week/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/1hsti6ax/warhammer-40000-december-core-rules-updates-this-week/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The December update is coming – here are some of the really important bits.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/40k_corerulesupdate-dec07-2-share-esaeo1hafx.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>REVEALED – New Officio Assassinorum agents sighted</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/qzu0l9zw/revealed-new-officio-assassinorum-agents-sighted/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/qzu0l9zw/revealed-new-officio-assassinorum-agents-sighted/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A deadly duo emerges from the shadows.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/2-share-zcn6bt82iy.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>New edition of Legions Imperialis makes epic-scale warfare even more epic</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/7ac1tz0x/new-edition-of-legions-imperialis-makes-epic-scale-warfare-even-more-epic/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/7ac1tz0x/new-edition-of-legions-imperialis-makes-epic-scale-warfare-even-more-epic/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Get your first look at the new core set for Legions Imperialis second edition.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/2-share-oe3tfxnlvh.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>New Warriors of Minas Tirith™ revealed!</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/08u40oai/new-warriors-of-minas-tirithtm-revealed/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/08u40oai/new-warriors-of-minas-tirithtm-revealed/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Reinforcements are on the way for the defenders of Gondor.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/2-share-hxogxkw8dg.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Christmas Countdown 7: Throne Questoris extract</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/3izmvmga/christmas-countdown-7-throne-questoris-extract/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/3izmvmga/christmas-countdown-7-throne-questoris-extract/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Enjoy a free chapter from the recent Warhammer 40,000 novel.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/xmascountdown7-2-share-inlkqs3whs.jpg" type="image/jpeg"/>
+    </item>
     <item>
       <title>Sunday Preview – Get ready for Christmas</title>
       <link>https://www.warhammer-community.com/en-gb/articles/ghmltm2m/sunday-preview-get-ready-for-christmas/</link>
@@ -125,46 +165,6 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <description>Which one will you pick?</description>
       <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/bl_bookoftheyear2026-dec02-2-share-duhwnsggqf.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Win a gaming PC with Warhammer+ and Dawn of War IV</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/dmqftfms/win-a-gaming-pc-with-warhammer-and-dawn-of-war-iv/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/dmqftfms/win-a-gaming-pc-with-warhammer-and-dawn-of-war-iv/</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Details on the epic prize draw, and a look at the upcoming shows on Warhammer TV.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/whplus-dec02-2-share-xcqzwgtim2.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Get ready for the World Championships of Warhammer - Warhammer Community</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/eyneii7x/get-ready-for-the-world-championships-of-warhammer/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/eyneii7x/get-ready-for-the-world-championships-of-warhammer/</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The World Championships of Warhammer kicks off in Barcelona on the 3rd December, and we’re bringing you all the action.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/featuredevents_worldchamps2026_nov2026-wgurrk8dpk.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Christmas Countdown 2: Ogor Mawtribes hear the Warcry</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/3y4yih4e/christmas-countdown-2-ogor-mawtribes-hear-the-warcry/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/3y4yih4e/christmas-countdown-2-ogor-mawtribes-hear-the-warcry/</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The Ogor Mawtribes bring their hunger to the Warhammer Age of Sigmar skirmish game.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/xmascountdown2-2-share-fugiuf8scp.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Ork Nobz prove might makes right in Kill Team</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/afnjkr7i/ork-nobz-prove-might-makes-right-in-kill-team/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/afnjkr7i/ork-nobz-prove-might-makes-right-in-kill-team/</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Be the biggest, hardest git around with new Ork rules.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/kt_nobzfocus-dec02-2-share-fuuqtry1jr.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Miniature of the Year 2026: Vote and win!</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/szotpwwx/miniature-of-the-year-2026-vote-and-win/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/szotpwwx/miniature-of-the-year-2026-vote-and-win/</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Choose your favourite to be in with a chance of winning a VIP trip to Warhammer World.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/moty-dec01-2-share-8gax55clh0.jpg" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
