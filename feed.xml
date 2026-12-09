@@ -5,7 +5,39 @@
     <link>https://www.warhammer-community.com/en-gb/all-news-and-features/</link>
     <description>Unofficial RSS feed for Warhammer Community, built from the site's home page and sitemap since the official listing page requires JavaScript. Dates are the articles' own published dates where they could be read, otherwise the time this feed first noticed the article.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Warhammer 40,000: December update – Xenos armies</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/zc6wtedd/warhammer-40000-december-update-xenos-armies/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/zc6wtedd/warhammer-40000-december-update-xenos-armies/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>There are big updates afoot – see how they’ll impact your armies.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/40k_xenosupdate-dec09-2-share-pcyyoqbbog.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>The Warhammer 40,000 Balance Update - Warhammer Community</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/hinyh1uu/update-to-the-warhammer-40000-rules-site/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/hinyh1uu/update-to-the-warhammer-40000-rules-site/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The Munitorum Field Manual is changing</description>
+      <enclosure url="https://assets.warhammer-community.com/40k_update-dec09-1-feature-t8lqvxob1f.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Christmas Countdown 9: Khazalite Holds join Warcry</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/jmrvq56k/christmas-countdown-9-khazalite-holds-join-warcry/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/jmrvq56k/christmas-countdown-9-khazalite-holds-join-warcry/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Mountain hold duardin join in the small-scale skirmish fun.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/xmascountdown9-2-share-fyzpeuwtzz.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Blood Bowl December Update gives Deathrollers and dashing knights new life</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/0yv5odwz/blood-bowl-december-update-gives-deathrollers-and-dashing-knights-new-life/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/0yv5odwz/blood-bowl-december-update-gives-deathrollers-and-dashing-knights-new-life/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>It’s time for another update and FAQ</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/bb_update-dec09-2-share-afpx3te94z.jpg" type="image/jpeg"/>
+    </item>
     <item>
       <title>Warhammer 40,000: December update – Forces of Chaos</title>
       <link>https://www.warhammer-community.com/en-gb/articles/moqhz9rf/warhammer-40000-december-update-forces-of-chaos/</link>
@@ -133,38 +165,6 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <description>Enjoy a free chapter from the new Warhammer Age of Sigmar book, yes-yes!</description>
       <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/xmascountdown4-2-share-zu2bxqewhe.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>The Christmas Countdown Hub</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/ogtgmzmn/the-christmas-countdown-hub/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/ogtgmzmn/the-christmas-countdown-hub/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description>All of the festive goodies in one place</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/xmascountdownhub-dec04-2-share-nnrtrs9t6l.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Just Another Kill Team Podcast chat Armageddon</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/1ddtlkam/just-another-kill-team-podcast-chat-armageddon/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/1ddtlkam/just-another-kill-team-podcast-chat-armageddon/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description>We get some top tips on the new Legion of the Damned and Ork Nobz kill teams.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/kt_inflarma-dec04-2-share-mfv4qkv4n5.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Shake up your games with Kill Team Approved Ops 2026</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/kgxjgcwa/shake-up-your-games-with-kill-team-approved-ops-2026/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/kgxjgcwa/shake-up-your-games-with-kill-team-approved-ops-2026/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Get a first look at new missions and rules.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/kt_approps-dec04-2-share-czksi6cywh.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Warhammer art through the years: Armageddon and the Legion of the Damned</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/nma5xjay/warhammer-art-through-the-years-armageddon-and-the-legion-of-the-damned/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/nma5xjay/warhammer-art-through-the-years-armageddon-and-the-legion-of-the-damned/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description>We’ve headed back to the notorious planet for some classic artwork.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/armageddonart-dec04-2-share-rxeka5zevl.jpg" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
