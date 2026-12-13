@@ -5,7 +5,31 @@
     <link>https://www.warhammer-community.com/en-gb/all-news-and-features/</link>
     <description>Unofficial RSS feed for Warhammer Community, built from the site's home page and sitemap since the official listing page requires JavaScript. Dates are the articles' own published dates where they could be read, otherwise the time this feed first noticed the article.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Saturday Pre-orders – Seraphon in-store now</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/bhvrklp4/saturday-pre-orders-seraphon-in-store-now/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/bhvrklp4/saturday-pre-orders-seraphon-in-store-now/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Enact the Great Plan and visit your local store.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/preorders-dec12-2-share-hj8l0xbml6.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Black Library Live at Warhammer World – All the reveals</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/1l9ywyxl/black-library-live-at-warhammer-world-all-the-reveals/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/1l9ywyxl/black-library-live-at-warhammer-world-all-the-reveals/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <description>New novels from across the worlds of Warhammer.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/2-share-iawpkcrmzb.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Christmas Countdown 12: New Armies of Infamy march on the Old World</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/ebcpspqu/christmas-countdown-12-new-armies-of-infamy-march-on-the-old-world/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/ebcpspqu/christmas-countdown-12-new-armies-of-infamy-march-on-the-old-world/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Download free rules for new thematic Battle March forces.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/xmascountdown12-2-share-face1sybuj.jpg" type="image/jpeg"/>
+    </item>
     <item>
       <title>Chaos and Stormcast painting inspired by the new Secret Level trailer - Warhammer Community</title>
       <link>https://www.warhammer-community.com/en-gb/articles/kpgjducz/chaos-and-stormcast-painting-inspired-by-the-new-secret-level-trailer/</link>
@@ -141,30 +165,6 @@
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <description>A deadly duo emerges from the shadows.</description>
       <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/2-share-zcn6bt82iy.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>New edition of Legions Imperialis makes epic-scale warfare even more epic</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/7ac1tz0x/new-edition-of-legions-imperialis-makes-epic-scale-warfare-even-more-epic/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/7ac1tz0x/new-edition-of-legions-imperialis-makes-epic-scale-warfare-even-more-epic/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Get your first look at the new core set for Legions Imperialis second edition.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/2-share-oe3tfxnlvh.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>New Warriors of Minas Tirith™ revealed!</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/08u40oai/new-warriors-of-minas-tirithtm-revealed/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/08u40oai/new-warriors-of-minas-tirithtm-revealed/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Reinforcements are on the way for the defenders of Gondor.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/2-share-hxogxkw8dg.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Christmas Countdown 7: Throne Questoris extract</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/3izmvmga/christmas-countdown-7-throne-questoris-extract/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/3izmvmga/christmas-countdown-7-throne-questoris-extract/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Enjoy a free chapter from the recent Warhammer 40,000 novel.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/xmascountdown7-2-share-inlkqs3whs.jpg" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
