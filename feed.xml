@@ -5,7 +5,31 @@
     <link>https://www.warhammer-community.com/en-gb/all-news-and-features/</link>
     <description>Unofficial RSS feed for Warhammer Community, built from the site's home page and sitemap since the official listing page requires JavaScript. Dates are the articles' own published dates where they could be read, otherwise the time this feed first noticed the article.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Astartes II – Meet the squad: day 1</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/qqa3pdf9/astartes-ii-meet-the-squad-day-1/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/qqa3pdf9/astartes-ii-meet-the-squad-day-1/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Get to know the unit from the Warhammer 40,000 animation.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/ast2_charart1-dec14-2-share-xo4qnykkd7.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Let the galaxy burn with classic Chaos Made to Order miniatures</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/d1bx5qb6/let-the-galaxy-burn-with-classic-chaos-made-to-order-miniatures/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/d1bx5qb6/let-the-galaxy-burn-with-classic-chaos-made-to-order-miniatures/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The warp opens, and classic Warhammer 40,000 miniatures return via our Made to Order service.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/mto_csm-dec14-2-share-9cbl0gdj9a.png" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Christmas Countdown 14: Hibou Khan: Seeker of Atonement extract</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/o8rymlof/christmas-countdown-14-hibou-khan-seeker-of-atonement-extract/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/o8rymlof/christmas-countdown-14-hibou-khan-seeker-of-atonement-extract/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Enjoy a free chapter from the recently revealed Horus Heresy novel.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/xmascountdown14-2-share-mq7fntrtjp.jpg" type="image/jpeg"/>
+    </item>
     <item>
       <title>Sunday Preview – Astartes II is nearly here!</title>
       <link>https://www.warhammer-community.com/en-gb/articles/uvazep7u/sunday-preview-astartes-ii-is-nearly-here/</link>
@@ -141,30 +165,6 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <description>See what’s on Warhammer TV this week.</description>
       <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/whplus-dec08-2-share-n60wrzmqw0.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Warhammer 40,000: December update – Forces of the Imperium</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/xtb6voup/warhammer-40000-december-update-forces-of-the-imperium/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/xtb6voup/warhammer-40000-december-update-forces-of-the-imperium/</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>There are big updates afoot – see how they’ll impact your armies.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/40k_impupdate-dec08-2-share-lhmh4iecfh.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Christmas Countdown 8: Solar Auxilia camouflage for the Horus Heresy: Part 1</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/f1slcgpn/christmas-countdown-8-solar-auxilia-camouflage-for-the-horus-heresy-part-1/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/f1slcgpn/christmas-countdown-8-solar-auxilia-camouflage-for-the-horus-heresy-part-1/</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Try out new painting guides from the Horus Heresy team.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/xmascountdown8-2-share-1zqwtuqrbl.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>The Rumour Engine – 8th of December</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/kwvj8gya/the-rumour-engine-8th-of-december/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/kwvj8gya/the-rumour-engine-8th-of-december/</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>What could it be?</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/rumourengine-dec08-2-share-cudgiclwf6.jpg" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
