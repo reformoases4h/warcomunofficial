@@ -5,7 +5,31 @@
     <link>https://www.warhammer-community.com/en-gb/all-news-and-features/</link>
     <description>Unofficial RSS feed for Warhammer Community, built from the site's home page and sitemap since the official listing page requires JavaScript. Dates are the articles' own published dates where they could be read, otherwise the time this feed first noticed the article.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Astartes II – Meet the Squad: Day 3</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/xzqfrvn6/astartes-ii-meet-the-squad-day-3/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/xzqfrvn6/astartes-ii-meet-the-squad-day-3/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Get to know the unit from the Warhammer 40,000 animation.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/ast2_charart3-dec16-2-share-skmkarkzlh.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Warhammer Age of Sigmar – Quarterly Battlescroll updates</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/csvvmz8l/warhammer-age-of-sigmar-quarterly-battlescroll-updates/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/csvvmz8l/warhammer-age-of-sigmar-quarterly-battlescroll-updates/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Take a look at the latest changes in the Mortal Realms.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/aos_update-dec16-2-share-sfcf5d5ejm.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Christmas Countdown 16: Warcry rules updates</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/ek6csb5t/christmas-countdown-16-warcry-rules-updates/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/ek6csb5t/christmas-countdown-16-warcry-rules-updates/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Download the latest rules for the Mortal Realms skirmish game.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/xmascountdown16-2-share-m7jafqxefl.jpg" type="image/jpeg"/>
+    </item>
     <item>
       <title>Astartes II – Meet the Squad: Day 2</title>
       <link>https://www.warhammer-community.com/en-gb/articles/usko9wv5/astartes-ii-meet-the-squad-day-2/</link>
@@ -141,30 +165,6 @@
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <description>New animation, coming to Prime Video summer 2027</description>
       <enclosure url="https://assets.warhammer-community.com/warcom-1-feature-koeaial1ts.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Christmas Countdown 10: Torch terrain in the Mortal Realms</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/gbjjy5fb/christmas-countdown-10-torch-terrain-in-the-mortal-realms/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/gbjjy5fb/christmas-countdown-10-torch-terrain-in-the-mortal-realms/</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Shake up your Warhammer Age of Sigmar game with a new battle tactic card.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/xmascountdown10-2-share-o2iowqzs3g.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Warhammer 40,000: December update – Xenos armies</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/zc6wtedd/warhammer-40000-december-update-xenos-armies/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/zc6wtedd/warhammer-40000-december-update-xenos-armies/</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>There are big updates afoot – see how they’ll impact your armies.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/40k_xenosupdate-dec09-2-share-pcyyoqbbog.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>The Warhammer 40,000 Balance Update - Warhammer Community</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/hinyh1uu/update-to-the-warhammer-40000-rules-site/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/hinyh1uu/update-to-the-warhammer-40000-rules-site/</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The Munitorum Field Manual is changing</description>
-      <enclosure url="https://assets.warhammer-community.com/40k_update-dec09-1-feature-t8lqvxob1f.jpg" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
