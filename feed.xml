@@ -5,7 +5,15 @@
     <link>https://www.warhammer-community.com/en-gb/all-news-and-features/</link>
     <description>Unofficial RSS feed for Warhammer Community, built from the site's home page and sitemap since the official listing page requires JavaScript. Dates are the articles' own published dates where they could be read, otherwise the time this feed first noticed the article.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Congratulations to the 2026 Warhammer Heroes winners</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/za7wcyna/congratulations-to-the-2026-warhammer-heroes-winners/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/za7wcyna/congratulations-to-the-2026-warhammer-heroes-winners/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Celebrating this year’s paragons of Warhammer positivity.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/whheroes2026_winners-dec17-2-share-h0j5ctkyhq.jpg" type="image/jpeg"/>
+    </item>
     <item>
       <title>Astartes II – Meet the Squad: Day 3</title>
       <link>https://www.warhammer-community.com/en-gb/articles/xzqfrvn6/astartes-ii-meet-the-squad-day-3/</link>
@@ -157,14 +165,6 @@
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <description>Stunning artwork showing Bretonnian knights invading the Land of the Dead.</description>
       <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/xmascountdown11-2-share-qt8m91zjds.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Revealed! First Warhammer Secret Level Season Two Teaser Trailer - Warhammer Community</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/hju3op58/revealed-first-warhammer-secret-level-season-two-teaser-trailer/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/hju3op58/revealed-first-warhammer-secret-level-season-two-teaser-trailer/</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New animation, coming to Prime Video summer 2027</description>
-      <enclosure url="https://assets.warhammer-community.com/warcom-1-feature-koeaial1ts.jpg" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
