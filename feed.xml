@@ -5,7 +5,15 @@
     <link>https://www.warhammer-community.com/en-gb/all-news-and-features/</link>
     <description>Unofficial RSS feed for Warhammer Community, built from the site's home page and sitemap since the official listing page requires JavaScript. Dates are the articles' own published dates where they could be read, otherwise the time this feed first noticed the article.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Astartes II – Meet the Squad: Day 5</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/kbzpi7yr/astartes-ii-meet-the-squad-day-5/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/kbzpi7yr/astartes-ii-meet-the-squad-day-5/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Get to know the unit from the Warhammer 40,000 animation.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/ast2_charart5-dec18-2-share-etkwfmbl1v.jpg" type="image/jpeg"/>
+    </item>
     <item>
       <title>Astartes II – Meet the Squad: Day 4</title>
       <link>https://www.warhammer-community.com/en-gb/articles/bzyq7wno/astartes-ii-meet-the-squad-day-4/</link>
@@ -157,14 +165,6 @@
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <description>Download free rules for new thematic Battle March forces.</description>
       <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/xmascountdown12-2-share-face1sybuj.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Chaos and Stormcast painting inspired by the new Secret Level trailer - Warhammer Community</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/kpgjducz/chaos-and-stormcast-painting-inspired-by-the-new-secret-level-trailer/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/kpgjducz/chaos-and-stormcast-painting-inspired-by-the-new-secret-level-trailer/</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Battle-worn guides for your Age of Sigmar miniatures</description>
-      <enclosure url="https://assets.warhammer-community.com/1-feature-ydmt1hcyfy.jpg" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
