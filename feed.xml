@@ -5,7 +5,23 @@
     <link>https://www.warhammer-community.com/en-gb/all-news-and-features/</link>
     <description>Unofficial RSS feed for Warhammer Community, built from the site's home page and sitemap since the official listing page requires JavaScript. Dates are the articles' own published dates where they could be read, otherwise the time this feed first noticed the article.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Christmas Countdown 19 – Wallpapers from Astartes II</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/zr8mnkhr/christmas-countdown-19-wallpapers-from-astartes-ii/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/zr8mnkhr/christmas-countdown-19-wallpapers-from-astartes-ii/</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Get some awesome artwork for your screen.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/astartes2wallpapers-dec19-2-share-plckppmbd5.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Saturday Pre-orders – The Red Terror burrows into store</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/d4chephp/saturday-pre-orders-the-red-terror-burrows-into-store/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/d4chephp/saturday-pre-orders-the-red-terror-burrows-into-store/</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Grab the latest Kill Team releases in-store today.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/preorders-dec19-2-share-x4y1wcufsn.jpg" type="image/jpeg"/>
+    </item>
     <item>
       <title>Watch Astartes II on Warhammer TV right now</title>
       <link>https://www.warhammer-community.com/en-gb/articles/jpg4yvfa/watch-astartes-ii-on-warhammer-tv-right-now/</link>
@@ -149,22 +165,6 @@
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
       <description>Get your popcorn ready for the latest awesome Warhammer animation.</description>
       <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/sundaypreview-dec13-2-share-p7zx1thocm.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Christmas Countdown 13: The Traveller’s Tumbrel</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/itbcrwxl/christmas-countdown-13-the-travellers-tumbrel/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/itbcrwxl/christmas-countdown-13-the-travellers-tumbrel/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Enjoy a free Warhammer Age of Sigmar short story.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/xmascountdown13-2-share-suefujzwki.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Saturday Pre-orders – Seraphon in-store now</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/bhvrklp4/saturday-pre-orders-seraphon-in-store-now/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/bhvrklp4/saturday-pre-orders-seraphon-in-store-now/</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Enact the Great Plan and visit your local store.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/preorders-dec12-2-share-hj8l0xbml6.jpg" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
