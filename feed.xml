@@ -5,7 +5,23 @@
     <link>https://www.warhammer-community.com/en-gb/all-news-and-features/</link>
     <description>Unofficial RSS feed for Warhammer Community, built from the site's home page and sitemap since the official listing page requires JavaScript. Dates are the articles' own published dates where they could be read, otherwise the time this feed first noticed the article.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Christmas Countdown 20: The Winter Gods</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/tyyaosm4/christmas-countdown-20-the-winter-gods/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/tyyaosm4/christmas-countdown-20-the-winter-gods/</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Enjoy a free Warhammer Age of Sigmar short story.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/xmascountdown20-2-share-uxhyw4mylx.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Sunday Preview – The Seeker Elite strike from the shadows</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/x6ca6vsf/sunday-preview-the-seeker-elite-strike-from-the-shadows/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/x6ca6vsf/sunday-preview-the-seeker-elite-strike-from-the-shadows/</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <description>New elite infantry for the Legiones Astartes spearhead next week’s pre-orders.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/sundaypreview-dec20-2-share-gsdn7ckfdh.jpg" type="image/jpeg"/>
+    </item>
     <item>
       <title>Christmas Countdown 19 – Wallpapers from Astartes II</title>
       <link>https://www.warhammer-community.com/en-gb/articles/zr8mnkhr/christmas-countdown-19-wallpapers-from-astartes-ii/</link>
@@ -149,22 +165,6 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <description>The warp opens, and classic Warhammer 40,000 miniatures return via our Made to Order service.</description>
       <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/mto_csm-dec14-2-share-9cbl0gdj9a.png" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Christmas Countdown 14: Hibou Khan: Seeker of Atonement extract</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/o8rymlof/christmas-countdown-14-hibou-khan-seeker-of-atonement-extract/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/o8rymlof/christmas-countdown-14-hibou-khan-seeker-of-atonement-extract/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Enjoy a free chapter from the recently revealed Horus Heresy novel.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/xmascountdown14-2-share-mq7fntrtjp.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Sunday Preview – Astartes II is nearly here!</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/uvazep7u/sunday-preview-astartes-ii-is-nearly-here/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/uvazep7u/sunday-preview-astartes-ii-is-nearly-here/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Get your popcorn ready for the latest awesome Warhammer animation.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/sundaypreview-dec13-2-share-p7zx1thocm.jpg" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
