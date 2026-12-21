@@ -5,7 +5,31 @@
     <link>https://www.warhammer-community.com/en-gb/all-news-and-features/</link>
     <description>Unofficial RSS feed for Warhammer Community, built from the site's home page and sitemap since the official listing page requires JavaScript. Dates are the articles' own published dates where they could be read, otherwise the time this feed first noticed the article.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Christmas Countdown 21: The Dirge of Morkai</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/wijx44ss/christmas-countdown-21-the-dirge-of-morkai/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/wijx44ss/christmas-countdown-21-the-dirge-of-morkai/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Hear a Fenrisian funeral song.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/2-share-uie3ph369q.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>New plastic Javelin Land Speeders swoop into the Horus Heresy</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/qed6k3lc/new-plastic-javelin-land-speeders-swoop-into-the-horus-heresy/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/qed6k3lc/new-plastic-javelin-land-speeders-swoop-into-the-horus-heresy/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Get your first look at the new Legiones Astartes kit for the Age of Darkness.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/thh_javelinreveal-dec21-2-share-4gytqwn3qf.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Revealed: 2026 Boxing Day miniatures</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/8rf8idu2/revealed-2026-boxing-day-miniatures/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/8rf8idu2/revealed-2026-boxing-day-miniatures/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Get your hands on two incredible models, in-store this festive season.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/boxdayminis-dec14-2-share-bbdtntcdwj.jpg" type="image/jpeg"/>
+    </item>
     <item>
       <title>Christmas Countdown 20: The Winter Gods</title>
       <link>https://www.warhammer-community.com/en-gb/articles/tyyaosm4/christmas-countdown-20-the-winter-gods/</link>
@@ -141,30 +165,6 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <description>The action-packed Warhammer 40,000 animation Astartes II is released this week!</description>
       <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/whplus-dec15-2-share-xyac4omivd.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Christmas Countdown 15: Solar Auxilia camouflage for the Horus Heresy part 2</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/yk5w7nif/christmas-countdown-15-solar-auxilia-camouflage-for-the-horus-heresy-part-2/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/yk5w7nif/christmas-countdown-15-solar-auxilia-camouflage-for-the-horus-heresy-part-2/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Try out new painting guides from the Horus Heresy team.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/xmascountdown15-2-share-7dxijfhawc.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Astartes II – Meet the squad: day 1</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/qqa3pdf9/astartes-ii-meet-the-squad-day-1/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/qqa3pdf9/astartes-ii-meet-the-squad-day-1/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Get to know the unit from the Warhammer 40,000 animation.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/ast2_charart1-dec14-2-share-xo4qnykkd7.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Let the galaxy burn with classic Chaos Made to Order miniatures</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/d1bx5qb6/let-the-galaxy-burn-with-classic-chaos-made-to-order-miniatures/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/d1bx5qb6/let-the-galaxy-burn-with-classic-chaos-made-to-order-miniatures/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The warp opens, and classic Warhammer 40,000 miniatures return via our Made to Order service.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/mto_csm-dec14-2-share-9cbl0gdj9a.png" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
