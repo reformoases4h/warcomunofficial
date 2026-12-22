@@ -5,7 +5,15 @@
     <link>https://www.warhammer-community.com/en-gb/all-news-and-features/</link>
     <description>Unofficial RSS feed for Warhammer Community, built from the site's home page and sitemap since the official listing page requires JavaScript. Dates are the articles' own published dates where they could be read, otherwise the time this feed first noticed the article.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>The Rumour Engine – 22nd of December</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/t5yikvr3/the-rumour-engine-22nd-of-december/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/t5yikvr3/the-rumour-engine-22nd-of-december/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>What could it be?</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/rumourengine-dec22-2-share-6ounwyxnms.jpg" type="image/jpeg"/>
+    </item>
     <item>
       <title>Christmas Countdown 21: The Dirge of Morkai</title>
       <link>https://www.warhammer-community.com/en-gb/articles/wijx44ss/christmas-countdown-21-the-dirge-of-morkai/</link>
@@ -157,14 +165,6 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <description>What could it be?</description>
       <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/rumourengine-dec15-1-feature-wx3lfkyont.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Astartes II ready to make its debut on Warhammer TV</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/jlqnjkyy/astartes-ii-ready-to-make-its-debut-on-warhammer-tv/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/jlqnjkyy/astartes-ii-ready-to-make-its-debut-on-warhammer-tv/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The action-packed Warhammer 40,000 animation Astartes II is released this week!</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/whplus-dec15-2-share-xyac4omivd.jpg" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
