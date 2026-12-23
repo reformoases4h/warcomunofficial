@@ -5,7 +5,31 @@
     <link>https://www.warhammer-community.com/en-gb/all-news-and-features/</link>
     <description>Unofficial RSS feed for Warhammer Community, built from the site's home page and sitemap since the official listing page requires JavaScript. Dates are the articles' own published dates where they could be read, otherwise the time this feed first noticed the article.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>A new Warhammer animation – and YOU decide who’s in it - Warhammer Community</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/9wshzkwp/a-new-warhammer-animation-and-you-decide-whos-in-it/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/9wshzkwp/a-new-warhammer-animation-and-you-decide-whos-in-it/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Warhammer+ subscribers get to have a say on who they want to see.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/whplus_subchoice-dec23-1-feature-lqfw24z0kh.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Christmas Countdown 23: Carcharodons: Grey Harvest extract</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/fbhfq1fh/christmas-countdown-23-carcharodons-grey-harvest-extract/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/fbhfq1fh/christmas-countdown-23-carcharodons-grey-harvest-extract/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Follow the brutal Space Marines into action in an extract from a forthcoming novel.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/xmascountdown23-2-share-qoukoc906c.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Return to Tallarn with the new Journal Tactica</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/f85xplor/return-to-tallarn-with-the-new-journal-tactica/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/f85xplor/return-to-tallarn-with-the-new-journal-tactica/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The Warhammer: The Horus Heresy Studio chats about the new rules supplement.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/thh_botp2-dec23-2-share-0rewnql3qf.jpg" type="image/jpeg"/>
+    </item>
     <item>
       <title>Astartes II: Into the space hulk</title>
       <link>https://www.warhammer-community.com/en-gb/articles/mo2i7wdq/astartes-ii-into-the-space-hulk/</link>
@@ -141,30 +165,6 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <description>Bring doom and destruction to Warhammer: The Old World with thematic new Battle March forces.</description>
       <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/xmascountdown17-2-share-39at3btl8w.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Congratulations to the 2026 Warhammer Heroes winners</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/za7wcyna/congratulations-to-the-2026-warhammer-heroes-winners/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/za7wcyna/congratulations-to-the-2026-warhammer-heroes-winners/</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Celebrating this year’s paragons of Warhammer positivity.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/whheroes2026_winners-dec17-2-share-h0j5ctkyhq.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Astartes II – Meet the Squad: Day 3</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/xzqfrvn6/astartes-ii-meet-the-squad-day-3/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/xzqfrvn6/astartes-ii-meet-the-squad-day-3/</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Get to know the unit from the Warhammer 40,000 animation.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/ast2_charart3-dec16-2-share-skmkarkzlh.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Warhammer Age of Sigmar – Quarterly Battlescroll updates</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/csvvmz8l/warhammer-age-of-sigmar-quarterly-battlescroll-updates/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/csvvmz8l/warhammer-age-of-sigmar-quarterly-battlescroll-updates/</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Take a look at the latest changes in the Mortal Realms.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/aos_update-dec16-2-share-sfcf5d5ejm.jpg" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
