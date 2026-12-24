@@ -5,7 +5,23 @@
     <link>https://www.warhammer-community.com/en-gb/all-news-and-features/</link>
     <description>Unofficial RSS feed for Warhammer Community, built from the site's home page and sitemap since the official listing page requires JavaScript. Dates are the articles' own published dates where they could be read, otherwise the time this feed first noticed the article.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Killer new rules for the Seeker Elite in Warhammer: The Horus Heresy</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/t2u62zum/killer-new-rules-for-the-seeker-elite-in-warhammer-the-horus-heresy/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/t2u62zum/killer-new-rules-for-the-seeker-elite-in-warhammer-the-horus-heresy/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Take a look at the updated rules for these clandestine killers.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/thh_seekerrules-dec24-2-share-8xpymsfckx.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Christmas Countdown 24: Cult of Sacrifice extract - Warhammer Community</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/frio6btl/christmas-countdown-24-cult-of-sacrifice-extract/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/frio6btl/christmas-countdown-24-cult-of-sacrifice-extract/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Devote your life to the God-Emperor with an extract from a forthcoming novel.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/xmascountdown24-1-feature-nlu0gm2soy.jpg" type="image/jpeg"/>
+    </item>
     <item>
       <title>A new Warhammer animation – and YOU decide who’s in it - Warhammer Community</title>
       <link>https://www.warhammer-community.com/en-gb/articles/9wshzkwp/a-new-warhammer-animation-and-you-decide-whos-in-it/</link>
@@ -149,22 +165,6 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <description>Get to know the unit from the Warhammer 40,000 animation.</description>
       <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/ast2_charart4-dec17-2-share-fvz9o1arin.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Da Red Gobbo’s Christmas Blind Buy Bonanza is now live! - Warhammer Community</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/39sj3cvq/da-red-gobbos-christmas-blind-buy-bonanza/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/39sj3cvq/da-red-gobbos-christmas-blind-buy-bonanza/</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Grab mystery character kits at a special price.</description>
-      <enclosure url="https://assets.warhammer-community.com/blindbuy-warcom-feat-ffljf0gc0z.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Christmas Countdown 17: New Armies of Infamy for the Ravening Hordes</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/omagiasl/christmas-countdown-17-new-armies-of-infamy-for-the-ravening-hordes/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/omagiasl/christmas-countdown-17-new-armies-of-infamy-for-the-ravening-hordes/</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Bring doom and destruction to Warhammer: The Old World with thematic new Battle March forces.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/xmascountdown17-2-share-39at3btl8w.jpg" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
