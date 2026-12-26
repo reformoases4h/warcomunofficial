@@ -5,7 +5,15 @@
     <link>https://www.warhammer-community.com/en-gb/all-news-and-features/</link>
     <description>Unofficial RSS feed for Warhammer Community, built from the site's home page and sitemap since the official listing page requires JavaScript. Dates are the articles' own published dates where they could be read, otherwise the time this feed first noticed the article.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Saturday Pre-orders – Hunt your next target with the Seeker Elite</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/seqiro1m/saturday-pre-orders-hunt-your-next-target-with-the-seeker-elite/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/seqiro1m/saturday-pre-orders-hunt-your-next-target-with-the-seeker-elite/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <description>New pre-orders land for Warhammer: The Horus Heresy.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/preorders-dec26-2-share-ba2ooezkrh.jpg" type="image/jpeg"/>
+    </item>
     <item>
       <title>Christmas Day Reveal – The Warhound Titan, now in plastic</title>
       <link>https://www.warhammer-community.com/en-gb/articles/lhed7nqy/christmas-day-reveal-the-warhound-titan-now-in-plastic/</link>
@@ -157,14 +165,6 @@
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
       <description>Grab the latest Kill Team releases in-store today.</description>
       <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/preorders-dec19-2-share-x4y1wcufsn.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Watch Astartes II on Warhammer TV right now</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/jpg4yvfa/watch-astartes-ii-on-warhammer-tv-right-now/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/jpg4yvfa/watch-astartes-ii-on-warhammer-tv-right-now/</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The Warhammer 40,000 animation is out – go and watch it!</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/astartes2_watchnow-date18-2-share-ys8jevr1ju.jpg" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
