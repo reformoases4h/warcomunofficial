@@ -5,7 +5,31 @@
     <link>https://www.warhammer-community.com/en-gb/all-news-and-features/</link>
     <description>Unofficial RSS feed for Warhammer Community, built from the site's home page and sitemap since the official listing page requires JavaScript. Dates are the articles' own published dates where they could be read, otherwise the time this feed first noticed the article.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Brainboyz try to remember what happened in 2026 on Warhammer TV</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/msgcdocx/brainboyz-try-to-remember-what-happened-in-2026-on-warhammer-tv/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/msgcdocx/brainboyz-try-to-remember-what-happened-in-2026-on-warhammer-tv/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Plus authors, painting, and the final cut of Astartes II.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-28-12/whplus-dec29-2-share-hk96h83007.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>The Rumour Engine – 29th of December</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/k1w263cc/the-rumour-engine-29th-of-december/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/k1w263cc/the-rumour-engine-29th-of-december/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>What could it be?</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-28-12/rumourengine-dec29-2-share-qbkslq0ehy.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Designers’ notes: Legions Imperialis 2nd edition</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/zjfl0zui/designers-notes-legions-imperialis-2nd-edition/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/zjfl0zui/designers-notes-legions-imperialis-2nd-edition/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>See what’s changing in epic-scale Age of Darkness battles.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-28-12/li_newgame-dec29-2-share-ptyuwbligx.jpg" type="image/jpeg"/>
+    </item>
     <item>
       <title>Celebrate store anniversaries in 2027 with incredible new miniatures</title>
       <link>https://www.warhammer-community.com/en-gb/articles/s7y6kzjk/celebrate-store-anniversaries-in-2027-with-incredible-new-miniatures/</link>
@@ -141,30 +165,6 @@
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <description>Hear a Fenrisian funeral song.</description>
       <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/2-share-uie3ph369q.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>New plastic Javelin Land Speeders swoop into the Horus Heresy</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/qed6k3lc/new-plastic-javelin-land-speeders-swoop-into-the-horus-heresy/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/qed6k3lc/new-plastic-javelin-land-speeders-swoop-into-the-horus-heresy/</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Get your first look at the new Legiones Astartes kit for the Age of Darkness.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/thh_javelinreveal-dec21-2-share-4gytqwn3qf.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Revealed: 2026 Boxing Day miniatures</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/8rf8idu2/revealed-2026-boxing-day-miniatures/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/8rf8idu2/revealed-2026-boxing-day-miniatures/</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Get your hands on two incredible models, in-store this festive season.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/boxdayminis-dec14-2-share-bbdtntcdwj.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Christmas Countdown 20: The Winter Gods</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/tyyaosm4/christmas-countdown-20-the-winter-gods/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/tyyaosm4/christmas-countdown-20-the-winter-gods/</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Enjoy a free Warhammer Age of Sigmar short story.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/xmascountdown20-2-share-uxhyw4mylx.jpg" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
