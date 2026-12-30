@@ -5,7 +5,31 @@
     <link>https://www.warhammer-community.com/en-gb/all-news-and-features/</link>
     <description>Unofficial RSS feed for Warhammer Community, built from the site's home page and sitemap since the official listing page requires JavaScript. Dates are the articles' own published dates where they could be read, otherwise the time this feed first noticed the article.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>2026 In Miniatures - Warhammer Community</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/vglbz6gf/2026-in-miniatures/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/vglbz6gf/2026-in-miniatures/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Look back on an incredible 12 months in the Warhammer hobby with the Warhammer Yearbook 2026 – only available with a Warhammer+ subscription.</description>
+      <enclosure url="https://assets.warhammer-community.com/thumbnail_16x9-c7f9myqhe1.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Inside White Dwarf 532 – The Legion of the Damned Return</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/njrcff2c/inside-white-dwarf-532-the-legion-of-the-damned-return/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/njrcff2c/inside-white-dwarf-532-the-legion-of-the-damned-return/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Get your first look inside January’s issue of the official Warhammer magazine.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-28-12/wd532-dec30-2-share-zgvxiqvlkf.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Defend or destroy Gondor™ with this new Middle-earth™ supplement</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/3lrvczp0/defend-or-destroy-gondortm-with-this-new-middle-earthtm-supplement/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/3lrvczp0/defend-or-destroy-gondortm-with-this-new-middle-earthtm-supplement/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>New rules and narrative scenarios for the Middle-earth Strategy Battle Game.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-28-12/me_siegeofgondor-dec30-2-share-gxpuuxnnjy.jpg" type="image/jpeg"/>
+    </item>
     <item>
       <title>Brainboyz try to remember what happened in 2026 on Warhammer TV</title>
       <link>https://www.warhammer-community.com/en-gb/articles/msgcdocx/brainboyz-try-to-remember-what-happened-in-2026-on-warhammer-tv/</link>
@@ -141,30 +165,6 @@
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
       <description>Catch up with the history of the infamous planet.</description>
       <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/xmascountdown22-2-share-6zei3yjduh.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Watch the final part of Astartes II in just two days</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/qvob8cze/watch-the-final-part-of-astartes-ii-in-just-two-days/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/qvob8cze/watch-the-final-part-of-astartes-ii-in-just-two-days/</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <description>A look ahead at this week’s upcoming Warhammer TV episodes.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/whplus-dec22-2-share_new-qwcgl4ckl4.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>The Rumour Engine – 22nd of December</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/t5yikvr3/the-rumour-engine-22nd-of-december/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/t5yikvr3/the-rumour-engine-22nd-of-december/</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <description>What could it be?</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/rumourengine-dec22-2-share-6ounwyxnms.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Christmas Countdown 21: The Dirge of Morkai</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/wijx44ss/christmas-countdown-21-the-dirge-of-morkai/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/wijx44ss/christmas-countdown-21-the-dirge-of-morkai/</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Hear a Fenrisian funeral song.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/2-share-uie3ph369q.jpg" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
