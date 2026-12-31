@@ -5,7 +5,31 @@
     <link>https://www.warhammer-community.com/en-gb/all-news-and-features/</link>
     <description>Unofficial RSS feed for Warhammer Community, built from the site's home page and sitemap since the official listing page requires JavaScript. Dates are the articles' own published dates where they could be read, otherwise the time this feed first noticed the article.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>New T’au Empire Supreme Commander spearheads the Great Expansion</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/jcdkabik/new-tau-empire-supreme-commander-spearheads-the-great-expansion/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/jcdkabik/new-tau-empire-supreme-commander-spearheads-the-great-expansion/</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <description>New battlesuits, updated classics, and more revealed for Warhammer 40,000.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-28-12/2-share02-mdf7gygjzq.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>A Huge Year for Warhammer+ - Warhammer Community</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/ejgejubb/a-huge-year-for-warhammer/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/ejgejubb/a-huge-year-for-warhammer/</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <description>2026 was BIG. Tell us your favourite moments in the comments, and look closely for a glimpse of what's coming in 2027.</description>
+      <enclosure url="https://assets.warhammer-community.com/whplus2027_thumbnail_16x9-okzth2mc5t.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Warhammer Miniature of the Year 2026 – The winners revealed</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/ziurtrih/warhammer-miniature-of-the-year-2026-the-winners-revealed/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/ziurtrih/warhammer-miniature-of-the-year-2026-the-winners-revealed/</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Take a look at your top picks from 2026.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-28-12/moty_results-dec31-2-share-upmbqiw39b.jpg" type="image/jpeg"/>
+    </item>
     <item>
       <title>2026 In Miniatures - Warhammer Community</title>
       <link>https://www.warhammer-community.com/en-gb/articles/vglbz6gf/2026-in-miniatures/</link>
@@ -141,30 +165,6 @@
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <description>Follow the brutal Space Marines into action in an extract from a forthcoming novel.</description>
       <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/xmascountdown23-2-share-qoukoc906c.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Return to Tallarn with the new Journal Tactica</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/f85xplor/return-to-tallarn-with-the-new-journal-tactica/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/f85xplor/return-to-tallarn-with-the-new-journal-tactica/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The Warhammer: The Horus Heresy Studio chats about the new rules supplement.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/thh_botp2-dec23-2-share-0rewnql3qf.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Astartes II: Into the space hulk</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/mo2i7wdq/astartes-ii-into-the-space-hulk/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/mo2i7wdq/astartes-ii-into-the-space-hulk/</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <description>A look at the environments in the new Warhammer 40,000 animation.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/astartes2_locations-dec22-2-share-v2z3eotpdj.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Christmas Countdown 22: The Necromunda timeline</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/w0vkmadm/christmas-countdown-22-the-necromunda-timeline/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/w0vkmadm/christmas-countdown-22-the-necromunda-timeline/</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Catch up with the history of the infamous planet.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/xmascountdown22-2-share-6zei3yjduh.jpg" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
