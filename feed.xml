@@ -5,7 +5,31 @@
     <link>https://www.warhammer-community.com/en-gb/all-news-and-features/</link>
     <description>Unofficial RSS feed for Warhammer Community, built from the site's home page and sitemap since the official listing page requires JavaScript. Dates are the articles' own published dates where they could be read, otherwise the time this feed first noticed the article.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>The Monster New Year Warhammer Preview – Tune in next Friday!</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/5tvtpxkq/the-monster-new-year-warhammer-preview-tune-in-next-friday/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/5tvtpxkq/the-monster-new-year-warhammer-preview-tune-in-next-friday/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Don’t miss any of the big reveals this week.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-28-12/2-share-umwvvbesyy.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Classic Khorne kits return via Made to Order</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/zzgepo5l/classic-khorne-kits-return-via-made-to-order/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/zzgepo5l/classic-khorne-kits-return-via-made-to-order/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Lead the charge into 2027 with classic followers of the Blood God.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-28-12/daemons_mto-jan01-2-share-ctc0gck1bc.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Black Library Book of the Year 2026 – The winners revealed</title>
+      <link>https://www.warhammer-community.com/en-gb/articles/sqpyz6jg/black-library-book-of-the-year-2026-the-winners-revealed/</link>
+      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/sqpyz6jg/black-library-book-of-the-year-2026-the-winners-revealed/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Find out which book you voted into the top spot.</description>
+      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-28-12/bookofyear2026winner-jan01-2-share-otipb3om67.jpg" type="image/jpeg"/>
+    </item>
     <item>
       <title>New T’au Empire Supreme Commander spearheads the Great Expansion</title>
       <link>https://www.warhammer-community.com/en-gb/articles/jcdkabik/new-tau-empire-supreme-commander-spearheads-the-great-expansion/</link>
@@ -141,30 +165,6 @@
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
       <description>Take a look at the updated rules for these clandestine killers.</description>
       <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/thh_seekerrules-dec24-2-share-8xpymsfckx.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Christmas Countdown 24: Cult of Sacrifice extract - Warhammer Community</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/frio6btl/christmas-countdown-24-cult-of-sacrifice-extract/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/frio6btl/christmas-countdown-24-cult-of-sacrifice-extract/</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Devote your life to the God-Emperor with an extract from a forthcoming novel.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/xmascountdown24-1-feature-nlu0gm2soy.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>A new Warhammer animation – and YOU decide who’s in it - Warhammer Community</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/9wshzkwp/a-new-warhammer-animation-and-you-decide-whos-in-it/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/9wshzkwp/a-new-warhammer-animation-and-you-decide-whos-in-it/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Warhammer+ subscribers get to have a say on who they want to see.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/whplus_subchoice-dec23-1-feature-lqfw24z0kh.jpg" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>Christmas Countdown 23: Carcharodons: Grey Harvest extract</title>
-      <link>https://www.warhammer-community.com/en-gb/articles/fbhfq1fh/christmas-countdown-23-carcharodons-grey-harvest-extract/</link>
-      <guid isPermaLink="true">https://www.warhammer-community.com/en-gb/articles/fbhfq1fh/christmas-countdown-23-carcharodons-grey-harvest-extract/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Follow the brutal Space Marines into action in an extract from a forthcoming novel.</description>
-      <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/xmascountdown23-2-share-qoukoc906c.jpg" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
